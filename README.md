@@ -19,18 +19,18 @@
 
 I'm a Senior Operations Manager with a B.Sc. in Computer Science and an MSc in Economics & Finance — currently building deep expertise in **cybersecurity, cloud security, and GRC (Governance, Risk & Compliance)**.
 
-My background spans running business operations, automating workflows with Python and SQL, and managing organizational risk — and I'm now applying that same rigor to information security, identity & access management, and regulatory frameworks like **GDPR, ISO 27001, and DORA**.
+My background spans running business operations, Product management , automating workflows using AI, Python , SQ and managing organizational risk — and I'm now applying that same rigor to information security, identity & access management and regulatory frameworks like **GDPR, ISO 27001 and DORA**.
 
-I write and build in public because I believe the transition into cybersecurity is more useful to document honestly than to perform.
+I write and build in public because I believe it is more useful to document honestly than to perform.
 
 <br/>
 
 ### 🎯 Currently
 
 - 🔐 Studying toward **CompTIA Security+**, **Microsoft SC-900**, and **AZ-500**
-- 📚 Building hands-on GRC and IAM/PAM knowledge — access control, identity governance, technology risk
-- ✍️ Writing weekly on GRC, cybersecurity, and blockchain risk on [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/)
-- 🧠 Learning cloud security fundamentals (Azure) as part of a career transition into a Cloud Security / GRC role
+- 📚 Building hands-on GRC and IAM/PAM knowledge — access control, identity governance, technology risk , Product 
+- ✍️ Writing weekly on Tech, GRC, cybersecurity, and blockchain risk on [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/)
+- 🧠 Learning  cloud security fundamentals (Azure) as part of  a Cloud Security / GRC 
 
 <br/>
 
@@ -80,7 +80,7 @@ I write and build in public because I believe the transition into cybersecurity 
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-*Open to conversations on GRC, cybersecurity, cloud security, and anyone else navigating a career transition into the field.*
+*Open to conversations on Operation , AI automation , GRC, cybersecurity, cloud security and anyone else navigating  into the field.*
 
 </div>
 
