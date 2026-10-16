@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:70B5F9&height=200&section=header&text=Mulualem%20Darimo&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Operations%20%7C%20GRC%20%26%20Cybersecurity%20%7C%20Cloud%20Security%20%7C%20Blockchain&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/mulualem-darimo-2025621ba/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
