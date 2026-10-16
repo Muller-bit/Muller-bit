@@ -11,7 +11,6 @@
 
 <br/>
 
-<img width="1107" height="192" alt="image" src="https://github.com/user-attachments/assets/39d75b54-d236-4bf2-91f6-a692f0dc380a" />
 
 
 ### 👋 About me
