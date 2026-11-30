@@ -15,23 +15,49 @@
 
 ### 👋 About me
 
-I'm a Senior Operations Manager with a B.Sc. in Computer Science and an MSc in Economics & Finance — currently building deep expertise in **cybersecurity, cloud security, and GRC (Governance, Risk & Compliance)**.
+# Hi there, I'm Mulualem Darimo 👋
 
-My background spans running business operations, Product management , automating workflows using AI, Python , SQ and managing organizational risk — and I'm now applying that same rigor to information security, identity & access management and regulatory frameworks like **GDPR, ISO 27001 and DORA**.
+**Cybersecurity, Financial Risk & GRC | BSc Computer Science | MSc Agri-food Economics & Trade**  
+📍 Poznań, Poland (Open to Relocation to Kraków) • 🔗 [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/) • 💻 [GitHub](https://github.com/Muller-bit)
 
-I write and build in public because I believe it is more useful to document honestly than to perform.
+I operate at the intersection of **cybersecurity**, **finance**, and **quantitative risk management**—combining a **BSc in Computer Science**, **MSc studies in Economics & Trade**, and **4+ years of operational risk, financial reconciliation, and internal controls experience** to protect financial infrastructure, digital assets, and high-integrity transaction workflows.
 
-<br/>
+---
 
-### 🎯 Currently
+## 🛡️ Focus Areas: Cybersecurity × Finance
+* **Financial Infrastructure Security & GRC:** Operational resilience, risk assessment, internal controls, audit readiness, third-party vendor oversight, and IAM/PAM & NIST concepts aligned with regulated financial environments (e.g., DORA/financial compliance).
+* **Threat Detection & Security Operations:** Incident handler journals, network traffic & attack analysis, log investigation, and defensive automation.
+* **DeFi, Smart Contract & Transaction Security:** Protocol vulnerability auditing, invariant/fuzz testing, and on-chain financial forensics (`Solidity`, `Foundry`, `Dune Analytics`, `Arkham`).
+* **Quantitative Risk & Financial Analytics:** Using `SQL`, `Python`, and econometrics to detect transactional anomalies, reconcile financial flows, and flag fraud or compliance exposure.
 
-- 🔐 Studying toward **CompTIA Security+**, **Microsoft SC-900**, and **AZ-500**
-- 📚 Building hands-on GRC and IAM/PAM knowledge — access control, identity governance, technology risk , Product 
-- ✍️ Writing weekly on Tech, GRC, cybersecurity, and blockchain risk on [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/)
-- 🧠 Learning  cloud security fundamentals (Azure) as part of  a Cloud Security / GRC 
+---
 
-<br/>
+## 🛠️ Tech Stack & Tools
+* **Languages & Data:** `Python` • `SQL` • `JavaScript` • `Solidity`
+* **Security & Lab Environment:** `Linux` • `Windows` • `VirtualBox` • `Git` • `Foundry` • `Remix IDE`
+* **Financial Forensics & Ops:** `Dune Analytics` • `Arkham` • `Jira` • `Confluence` • `Postman` • `Advanced Excel`
 
+---
+
+## 📜 Certifications & Continuous Learning
+* **Google Cybersecurity Certificate** — Coursera (2026)
+* **CS50's Introduction to Cybersecurity (CS50CS)** — HarvardX (2026)
+* **AI Security & Governance** — *AI Security for Everyone* (Completed) & *AI Cybersecurity and Governance* (In Progress)
+* **Introduction to Cybersecurity** — Cisco Networking Academy
+* **Blockchain, Smart Contract & Wallet Security** — Cyfrin Updraft (`Solidity`, `Foundry`)
+* **JavaScript Algorithms & Data Structures** — freeCodeCamp
+
+---
+
+## 📂 Featured Work
+* **Cybersecurity Incident & Detection Labs:** Documented incident response journals, network traffic analyses, and security log queries (`SQL`, `Python`).
+* **Financial Anomaly & Risk Analytics:** Quantitative pipelines and queries designed to monitor operational KPIs, reconcile payment data, and detect irregularities.
+* **Smart Contract & Protocol Auditing:** Security test suites and vulnerability analyses evaluating transaction integrity and economic risk exposure in decentralized finance (`Solidity`, `Foundry`).
+
+---
+
+## 📫 Let's Connect
+Open to roles and collaborations at the intersection of **Cybersecurity (CISO, SOC, IAM/PAM, GRC)**, **Financial Risk & Fraud Analytics**, and **FinTech/Capital Markets Infrastructure** across Poland and Europe. Reach out via [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/) or **mulualemdarimo76@gmail.com**.
 ### 🛠️ Tools & technologies
 
 <div align="center">
