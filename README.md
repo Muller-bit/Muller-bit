@@ -4,7 +4,7 @@
 # Hi there, I'm Mulualem Darimo 👋
 
 **Cybersecurity, Financial Risk & GRC | BSc Computer Science | MSc Agri-food Economics & Trade**  
-📍 Poznań, Poland (Open to Relocation to Kraków) • 🔗 [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/) • 💻 [GitHub](https://github.com/Muller-bit)
+📍 Poland • 🔗 [LinkedIn](https://www.linkedin.com/in/mulualem-darimo-2025621ba/) • 💻 [GitHub](https://github.com/Muller-bit)
 
 I operate at the intersection of **cybersecurity**, **finance**, and **quantitative risk management**—combining a **BSc in Computer Science**, **MSc studies in Economics & Trade**, and **4+ years of operational risk, financial reconciliation, and internal controls experience** to protect financial infrastructure, digital assets, and high-integrity transaction workflows.
 
