@@ -1,17 +1,3 @@
-<div align="center">
-
-
-<a href="https://www.linkedin.com/in/mulualem-darimo-2025621ba/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<img src="https://img.shields.io/badge/Based_in-Pozna%C5%84%2C_Poland-70B5F9?style=for-the-badge" />
-<img src="https://komarev.com/ghpvc/?username=Muller-bit&style=for-the-badge&color=0A66C2&label=Profile+Views" />
-
-</div>
-
-<br/>
-
-
 
 ### 👋 About me
 
